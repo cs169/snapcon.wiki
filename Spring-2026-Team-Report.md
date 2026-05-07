@@ -21,10 +21,10 @@ Here's a link to our [final presentation](https://docs.google.com/presentation/d
 
 ## Future Work
 
-For the future, 
+There are plenty of open issues for the future. Notably the CI is not green, owing to a few failing tests that could be fixed up. Additionally there is an upstream merge from OSEM that might be nice to have done. 
 
 ## Advice and Notes to the Next Team
 
-Make sure to get the app up and running locally ASAP. Since the app runs on Rails 3.x.x, sometimes computers will complain about it, so make sure to deal with that early! Professor Ball `@cycomachead`_ is a really great resource so make sure to utilize him whenever you feel stuck or do not know what to do. Good Luck!
+Make sure to get the app up and running locally ASAP. Since the app runs on Rails 3.x.x, sometimes computers will complain about it, so make sure to deal with that early. Professor Ball `@cycomachead` is a really great resource so make sure to utilize him whenever you feel stuck or do not know what to do. Meet early, meet often, and good luck!
 
 _Last updated by `@Ethan-Stone1`_
