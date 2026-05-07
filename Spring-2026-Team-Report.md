@@ -3,9 +3,6 @@ Snap!Con is a conference held every year for creators and users of Snap!, the dr
 
 ## Epics and Major Features Completed
 
-Tentative Acceptance
-PR #74
-
 ## Future Work
 
 ## Advice and Notes to the Next Team
