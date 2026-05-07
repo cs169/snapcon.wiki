@@ -3,10 +3,11 @@ Snap!Con is a conference held every year for creators and users of Snap!, the dr
 
 ## Epics and Major Features Completed
 
-Tentative Acceptance of Events
-* [PR #74](https://github.com/cs169/snapcon/pull/74)
+Tentative Acceptance of Events - [PR #74](https://github.com/cs169/snapcon/pull/74)
 
-* [[PR #59](https://github.com/cs169/snapcon/pull/59)]
+Event Duplication - [PR #60] (https://github.com/cs169/snapcon/pull/60)
+
+Conference Duplication - [PR #59](https://github.com/cs169/snapcon/pull/59)
 
 ## Future Work
 
