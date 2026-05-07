@@ -5,12 +5,24 @@ Snap!Con is a conference held every year for creators and users of Snap!, the dr
 
 Tentative Acceptance of Events - [PR #74](https://github.com/cs169/snapcon/pull/74)
 
-Event Duplication - [PR #60] (https://github.com/cs169/snapcon/pull/60)
+Event Duplication - [PR #60](https://github.com/cs169/snapcon/pull/60)
 
 Conference Duplication - [PR #59](https://github.com/cs169/snapcon/pull/59)
 
+Stripe API update - [PR #58](https://github.com/cs169/snapcon/pull/58)
+
+Bug Fixes
+* [PR #71](https://github.com/cs169/snapcon/pull/71)
+* [PR #63](https://github.com/cs169/snapcon/pull/63)
+* [PR #62](https://github.com/cs169/snapcon/pull/62)
+* [PR #52](https://github.com/cs169/snapcon/pull/52)
+
 ## Future Work
 
+For the future, 
+
 ## Advice and Notes to the Next Team
+
+Make sure to get the app up and running locally ASAP. Since the app runs on Rails 3.x.x, sometimes computers will complain about it, so make sure to deal with that early! Professor Ball `@cycomachead`_ is a really great resource so make sure to utilize him whenever you feel stuck or do not know what to do. Good Luck!
 
 _Last updated by `@Ethan-Stone1`_
