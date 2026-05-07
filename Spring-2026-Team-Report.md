@@ -17,6 +17,8 @@ Bug Fixes
 * [PR #62](https://github.com/cs169/snapcon/pull/62)
 * [PR #52](https://github.com/cs169/snapcon/pull/52)
 
+Here's a link to our [final presentation](https://docs.google.com/presentation/d/1wWgdDunXySBtOf1iQrhBzlLpHscRceOtkEZhUZE4BQs/edit?usp=sharing) that shows some (but not all) of what we worked on
+
 ## Future Work
 
 For the future, 
